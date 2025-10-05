@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body, html, #root {
+    height: 100%;
+    margin: 0px;
+    overflow: hidden;
+}
+body {
+    font-family: LatoWeb, Helvetica, sans-serif;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    color: black;
+}
+.styled__Header {
+    display: flex;
+    justify-content: space-between;
+    height: 3rem;
+    position: relative;
+    background: rgb(31, 36, 46);
+}
+.styled__Header-Navbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 3rem;
+    padding: 1rem;
+    border-bottom: 1px solid rgb(194, 201, 214);
+}
+.BrandLink {
+    padding: 0px 0.75rem;
+}
+.styled__Navbar {
+    flex-basis: 100%;
+}
+nav.styled__Navbar {
+    top: 0;
+    /* padding-top: 0 !important; */
+}
+.styled__StyledList-ul {
+    display: flex;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+
+    background: rgb(31, 36, 46);
+}
+/* .styled__StyledList-ul:hover {
+    background-color: rgb(61, 71, 91);
+} */
+.styled__StyledItem-li {
+    display: flex;
+    height: 3rem;
+    align-items: center;
+    position: relative;
+    transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.styled__StyledItem-li:hover .dropdown-menu-container {
+    display: block;
+}
+.styled__StyledLink-a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 3rem;
+    text-transform: capitalize;
+    white-space: nowrap;
+    padding: 0px 1rem;
+    color: white !important;
+}
+.styled__StyledLink-a.active,
+.styled__StyledLink-a:hover {
+    background-color: rgb(61, 71, 91);
+}
+
+.egvlQm {
+    width: 1rem;
+    height: 1rem;
+    display: inline-block;
+    fill: white;
+}
+.kSOxsK {
+    vertical-align: sub;
+    height: 0.75rem;
+    width: 0.75rem;
+    margin-left: 0.5rem;
+}
+.styled__StyledLink-a-span {
+    display: inline-block;
+    position: relative;
+}
+.dropdown-menu-container {
+    position: absolute;
+    display: none;
+    z-index: 108;
+    top: 100%;
+    /* left: 0px; */
+    transition: all 0.2s ease-in-out;
+}
+.navbar-right {
+    right: 0;
+}
+
+.dropdown-container-items {
+    box-shadow: rgba(31, 36, 46, 0.2) 0px 15px 20px 0px;
+    background: white;
+    list-style: none;
+    padding: 0px;
+    border-radius: 0.25rem;
+    width: 12.5rem;
+    max-height: calc(-4.25rem + 100vh);
+    overflow: auto;
+}
+.dropdown-menu-list-items {
+    position: relative;
+    min-height: 2rem;
+}
+.dropdown-menu-list-items:first-child
+.styled__StyledLink-a {
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+}
+.dropdown-menu-list-a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 1rem;
+    color: inherit;
+    padding: 0.5rem;
+}
+.dropdown-menu-list-a.active {
+    background-color: rgb(240, 242, 245);
+}
+.dropdown-menu-list-a:hover {
+    background-color: #f2f3f5;
+}
+
+.menu-list-a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 3rem;
+    text-transform: capitalize;
+    white-space: nowrap;
+    padding: 0px 1rem;
+    color: white !important;
+}
+
+.styled__RightSideContent {
+    display: flex;
+    flex-direction: row;
+}
+
+
+.Translate__TransText-messages {
+    color: black;
+    font-size: 0.875rem;
+    line-height: 1rem;
+    font-weight: 700;
+    margin: 0px;
+    padding: 0px;
+}
+.gutueL {
+    background-color: transparent;
+}
+
+.btn-new-message {
+    display: inline-flex;
+}
+.styled__StyledIconButton {
+    background-color: transparent;
+    padding: 0px;
+    width: 2rem;
+}
+.styled__StyledIconButton svg {
+        transition: fill 100ms ease-in-out;
+}
+.styled__StyledButton {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.0125rem;
+    height: 2rem;
+    line-height: 1.9rem;
+    /* padding: 0px 0.75rem; */
+    border-width: 1px;
+    border-style: solid;
+    border-color: transparent;
+    border-radius: 0.25rem;
+    box-sizing: border-box;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    text-align: center;
+    touch-action: manipulation;
+    user-select: none;
+    vertical-align: middle;
+    white-space: nowrap;
+    -webkit-font-smoothing: antialiased;
+    transition: color 100ms ease-in-out, 
+        background-color 100ms ease-in-out, 
+        border-color 100ms ease-in-out, 
+        box-shadow 100ms ease-in-out;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.dANMht {
+    width: 1rem;
+    height: 1rem;
+    display: inline-block;
+    fill: rgb(41, 48, 61);
+}
+.btn-new-message svg {
+    fill: rgb(41, 48, 61);
+}
+.message-tab {
+    display: block;
+    height: 3rem;
+    padding: 1rem;
+    border-bottom: 1px solid rgb(194, 201, 214);
+    text-decoration: none;
+}
+.message-tab:hover {
+    background-color: #f2f3f5;
+}
+
+.styled__StyledText {
+    color: white;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    margin: 0px;
+    padding: 0px;
+}
+.styled__BadgeText {
+    padding: 0.125rem 0.4375rem;
+    margin-right: 0.5rem;
+    background: rgb(25, 114, 229);
+    color: white;
+    border-radius: 1rem;
+}
+
+
+.user-account-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.0125rem;
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 3rem;
+    text-transform: capitalize;
+    white-space: nowrap;
+    padding: 0px 1rem;
+    color: white !important;
+}
+.styled__StyledAvatarDiv {
+    position: relative;
+    display: inline-block;
+    width: 2rem;
+    min-width: 2rem;
+    height: 2rem;
+}
+.profile-img-container {
+    vertical-align: middle;
+}
+.profile-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateY(0px);
+}
+.profile-default {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateZ(0px);
+    color: white;
+    text-transform: uppercase;
+    background: rgb(41, 48, 61);
+}
